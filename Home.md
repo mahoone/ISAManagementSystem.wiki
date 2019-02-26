@@ -2,7 +2,7 @@ C# program that provides a front-end and enforces business logic for the databas
 
 Main Form:
 
-![Main Form](https://cdn1.imggmi.com/uploads/2019/2/27/097eb4f496c523a486abd1dfde97ab98-full.png)
+![Main Form](https://imgur.com/a/2NhIsPrabd1dfde97ab98-full.png)
 
 ISA Form:
 
